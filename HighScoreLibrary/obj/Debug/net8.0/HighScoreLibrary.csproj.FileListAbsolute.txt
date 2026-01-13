@@ -1,0 +1,11 @@
+C:\Users\dima\Downloads\PSDLab2 Starter\PSDLab2 Starter\HighScoreLibrary\bin\Debug\net8.0\HighScoreLibrary.deps.json
+C:\Users\dima\Downloads\PSDLab2 Starter\PSDLab2 Starter\HighScoreLibrary\bin\Debug\net8.0\HighScoreLibrary.dll
+C:\Users\dima\Downloads\PSDLab2 Starter\PSDLab2 Starter\HighScoreLibrary\bin\Debug\net8.0\HighScoreLibrary.pdb
+C:\Users\dima\Downloads\PSDLab2 Starter\PSDLab2 Starter\HighScoreLibrary\obj\Debug\net8.0\HighScoreLibrary.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\dima\Downloads\PSDLab2 Starter\PSDLab2 Starter\HighScoreLibrary\obj\Debug\net8.0\HighScoreLibrary.AssemblyInfoInputs.cache
+C:\Users\dima\Downloads\PSDLab2 Starter\PSDLab2 Starter\HighScoreLibrary\obj\Debug\net8.0\HighScoreLibrary.AssemblyInfo.cs
+C:\Users\dima\Downloads\PSDLab2 Starter\PSDLab2 Starter\HighScoreLibrary\obj\Debug\net8.0\HighScoreLibrary.csproj.CoreCompileInputs.cache
+C:\Users\dima\Downloads\PSDLab2 Starter\PSDLab2 Starter\HighScoreLibrary\obj\Debug\net8.0\HighScoreLibrary.dll
+C:\Users\dima\Downloads\PSDLab2 Starter\PSDLab2 Starter\HighScoreLibrary\obj\Debug\net8.0\refint\HighScoreLibrary.dll
+C:\Users\dima\Downloads\PSDLab2 Starter\PSDLab2 Starter\HighScoreLibrary\obj\Debug\net8.0\HighScoreLibrary.pdb
+C:\Users\dima\Downloads\PSDLab2 Starter\PSDLab2 Starter\HighScoreLibrary\obj\Debug\net8.0\ref\HighScoreLibrary.dll

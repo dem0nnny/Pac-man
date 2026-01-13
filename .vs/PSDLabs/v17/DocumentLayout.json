@@ -1,0 +1,155 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\dima\\Downloads\\PSDLab2 Starter\\PSDLab2 Starter\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{496B50B6-3342-41DF-8DC3-D6E9FBC7643A}|PSDLabs\\PSDLabs.csproj|c:\\users\\dima\\downloads\\psdlab2 starter\\psdlab2 starter\\psdlabs\\gamecode\\mazegame.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{496B50B6-3342-41DF-8DC3-D6E9FBC7643A}|PSDLabs\\PSDLabs.csproj|solutionrelative:psdlabs\\gamecode\\mazegame.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{496B50B6-3342-41DF-8DC3-D6E9FBC7643A}|PSDLabs\\PSDLabs.csproj|c:\\users\\dima\\downloads\\psdlab2 starter\\psdlab2 starter\\psdlabs\\1_root\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{496B50B6-3342-41DF-8DC3-D6E9FBC7643A}|PSDLabs\\PSDLabs.csproj|solutionrelative:psdlabs\\1_root\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6714AD8-8018-41CA-A4B5-5F6CE9C6AC91}|HighScoreLibrary\\HighScoreLibrary.csproj|c:\\users\\dima\\downloads\\psdlab2 starter\\psdlab2 starter\\highscorelibrary\\highscoremanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E6714AD8-8018-41CA-A4B5-5F6CE9C6AC91}|HighScoreLibrary\\HighScoreLibrary.csproj|solutionrelative:highscorelibrary\\highscoremanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{496B50B6-3342-41DF-8DC3-D6E9FBC7643A}|PSDLabs\\PSDLabs.csproj|c:\\users\\dima\\downloads\\psdlab2 starter\\psdlab2 starter\\psdlabs\\gameobjects\\player.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{496B50B6-3342-41DF-8DC3-D6E9FBC7643A}|PSDLabs\\PSDLabs.csproj|solutionrelative:psdlabs\\gameobjects\\player.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{496B50B6-3342-41DF-8DC3-D6E9FBC7643A}|PSDLabs\\PSDLabs.csproj|c:\\users\\dima\\downloads\\psdlab2 starter\\psdlab2 starter\\psdlabs\\gameobjects\\enemy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{496B50B6-3342-41DF-8DC3-D6E9FBC7643A}|PSDLabs\\PSDLabs.csproj|solutionrelative:psdlabs\\gameobjects\\enemy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{496B50B6-3342-41DF-8DC3-D6E9FBC7643A}|PSDLabs\\PSDLabs.csproj|c:\\users\\dima\\downloads\\psdlab2 starter\\psdlab2 starter\\psdlabs\\gameobjects\\chasingenemies.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{496B50B6-3342-41DF-8DC3-D6E9FBC7643A}|PSDLabs\\PSDLabs.csproj|solutionrelative:psdlabs\\gameobjects\\chasingenemies.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{496B50B6-3342-41DF-8DC3-D6E9FBC7643A}|PSDLabs\\PSDLabs.csproj|c:\\users\\dima\\downloads\\psdlab2 starter\\psdlab2 starter\\psdlabs\\gameobjects\\gameobject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{496B50B6-3342-41DF-8DC3-D6E9FBC7643A}|PSDLabs\\PSDLabs.csproj|solutionrelative:psdlabs\\gameobjects\\gameobject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{496B50B6-3342-41DF-8DC3-D6E9FBC7643A}|PSDLabs\\PSDLabs.csproj|c:\\users\\dima\\downloads\\psdlab2 starter\\psdlab2 starter\\psdlabs\\psdlabs.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{496B50B6-3342-41DF-8DC3-D6E9FBC7643A}|PSDLabs\\PSDLabs.csproj|solutionrelative:psdlabs\\psdlabs.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\dima\\Downloads\\PSDLab2 Starter\\PSDLab2 Starter\\PSDLabs\\1_Root\\Program.cs",
+              "RelativeDocumentMoniker": "PSDLabs\\1_Root\\Program.cs",
+              "ToolTip": "C:\\Users\\dima\\Downloads\\PSDLab2 Starter\\PSDLab2 Starter\\PSDLabs\\1_Root\\Program.cs",
+              "RelativeToolTip": "PSDLabs\\1_Root\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T23:53:33.691Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "HighScoreManager.cs",
+              "DocumentMoniker": "C:\\Users\\dima\\Downloads\\PSDLab2 Starter\\PSDLab2 Starter\\HighScoreLibrary\\HighScoreManager.cs",
+              "RelativeDocumentMoniker": "HighScoreLibrary\\HighScoreManager.cs",
+              "ToolTip": "C:\\Users\\dima\\Downloads\\PSDLab2 Starter\\PSDLab2 Starter\\HighScoreLibrary\\HighScoreManager.cs",
+              "RelativeToolTip": "HighScoreLibrary\\HighScoreManager.cs",
+              "ViewState": "AgIAAD0AAAAAAAAAAAAcwAkAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T00:11:56.069Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "GameObject.cs",
+              "DocumentMoniker": "C:\\Users\\dima\\Downloads\\PSDLab2 Starter\\PSDLab2 Starter\\PSDLabs\\GameObjects\\GameObject.cs",
+              "RelativeDocumentMoniker": "PSDLabs\\GameObjects\\GameObject.cs",
+              "ToolTip": "C:\\Users\\dima\\Downloads\\PSDLab2 Starter\\PSDLab2 Starter\\PSDLabs\\GameObjects\\GameObject.cs",
+              "RelativeToolTip": "PSDLabs\\GameObjects\\GameObject.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAAAcwDUAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T00:24:20.204Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ChasingEnemies.cs",
+              "DocumentMoniker": "C:\\Users\\dima\\Downloads\\PSDLab2 Starter\\PSDLab2 Starter\\PSDLabs\\GameObjects\\ChasingEnemies.cs",
+              "RelativeDocumentMoniker": "PSDLabs\\GameObjects\\ChasingEnemies.cs",
+              "ToolTip": "C:\\Users\\dima\\Downloads\\PSDLab2 Starter\\PSDLab2 Starter\\PSDLabs\\GameObjects\\ChasingEnemies.cs",
+              "RelativeToolTip": "PSDLabs\\GameObjects\\ChasingEnemies.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T13:05:41.681Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Enemy.cs",
+              "DocumentMoniker": "C:\\Users\\dima\\Downloads\\PSDLab2 Starter\\PSDLab2 Starter\\PSDLabs\\GameObjects\\Enemy.cs",
+              "RelativeDocumentMoniker": "PSDLabs\\GameObjects\\Enemy.cs",
+              "ToolTip": "C:\\Users\\dima\\Downloads\\PSDLab2 Starter\\PSDLab2 Starter\\PSDLabs\\GameObjects\\Enemy.cs",
+              "RelativeToolTip": "PSDLabs\\GameObjects\\Enemy.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T00:24:58.381Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Player.cs",
+              "DocumentMoniker": "C:\\Users\\dima\\Downloads\\PSDLab2 Starter\\PSDLab2 Starter\\PSDLabs\\GameObjects\\Player.cs",
+              "RelativeDocumentMoniker": "PSDLabs\\GameObjects\\Player.cs",
+              "ToolTip": "C:\\Users\\dima\\Downloads\\PSDLab2 Starter\\PSDLab2 Starter\\PSDLabs\\GameObjects\\Player.cs",
+              "RelativeToolTip": "PSDLabs\\GameObjects\\Player.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T23:57:35.099Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MazeGame.cs",
+              "DocumentMoniker": "C:\\Users\\dima\\Downloads\\PSDLab2 Starter\\PSDLab2 Starter\\PSDLabs\\GameCode\\MazeGame.cs",
+              "RelativeDocumentMoniker": "PSDLabs\\GameCode\\MazeGame.cs",
+              "ToolTip": "C:\\Users\\dima\\Downloads\\PSDLab2 Starter\\PSDLab2 Starter\\PSDLabs\\GameCode\\MazeGame.cs",
+              "RelativeToolTip": "PSDLabs\\GameCode\\MazeGame.cs",
+              "ViewState": "AgIAAGoAAAAAAAAAAAAYwDkAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-22T21:39:00.838Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "PSDLabs.csproj",
+              "DocumentMoniker": "C:\\Users\\dima\\Downloads\\PSDLab2 Starter\\PSDLab2 Starter\\PSDLabs\\PSDLabs.csproj",
+              "RelativeDocumentMoniker": "PSDLabs\\PSDLabs.csproj",
+              "ToolTip": "C:\\Users\\dima\\Downloads\\PSDLab2 Starter\\PSDLab2 Starter\\PSDLabs\\PSDLabs.csproj",
+              "RelativeToolTip": "PSDLabs\\PSDLabs.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-10T23:57:22.617Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

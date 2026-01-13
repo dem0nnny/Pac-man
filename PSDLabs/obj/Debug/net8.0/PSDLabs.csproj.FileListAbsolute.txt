@@ -1,0 +1,64 @@
+C:\Users\bgyou\source\repos\PSDLabs\PSDLabs\bin\Debug\net8.0\PSDLabs.exe
+C:\Users\bgyou\source\repos\PSDLabs\PSDLabs\bin\Debug\net8.0\PSDLabs.deps.json
+C:\Users\bgyou\source\repos\PSDLabs\PSDLabs\bin\Debug\net8.0\PSDLabs.runtimeconfig.json
+C:\Users\bgyou\source\repos\PSDLabs\PSDLabs\bin\Debug\net8.0\PSDLabs.dll
+C:\Users\bgyou\source\repos\PSDLabs\PSDLabs\bin\Debug\net8.0\PSDLabs.pdb
+C:\Users\bgyou\source\repos\PSDLabs\PSDLabs\obj\Debug\net8.0\PSDLabs.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\bgyou\source\repos\PSDLabs\PSDLabs\obj\Debug\net8.0\PSDLabs.AssemblyInfoInputs.cache
+C:\Users\bgyou\source\repos\PSDLabs\PSDLabs\obj\Debug\net8.0\PSDLabs.AssemblyInfo.cs
+C:\Users\bgyou\source\repos\PSDLabs\PSDLabs\obj\Debug\net8.0\PSDLabs.csproj.CoreCompileInputs.cache
+C:\Users\bgyou\source\repos\PSDLabs\PSDLabs\obj\Debug\net8.0\PSDLabs.dll
+C:\Users\bgyou\source\repos\PSDLabs\PSDLabs\obj\Debug\net8.0\refint\PSDLabs.dll
+C:\Users\bgyou\source\repos\PSDLabs\PSDLabs\obj\Debug\net8.0\PSDLabs.pdb
+C:\Users\bgyou\source\repos\PSDLabs\PSDLabs\obj\Debug\net8.0\PSDLabs.genruntimeconfig.cache
+C:\Users\bgyou\source\repos\PSDLabs\PSDLabs\obj\Debug\net8.0\ref\PSDLabs.dll
+C:\Users\bgyou\Desktop\PSDLab2 Starter\PSDLabs\bin\Debug\net8.0\PSDLabs.exe
+C:\Users\bgyou\Desktop\PSDLab2 Starter\PSDLabs\bin\Debug\net8.0\PSDLabs.deps.json
+C:\Users\bgyou\Desktop\PSDLab2 Starter\PSDLabs\bin\Debug\net8.0\PSDLabs.runtimeconfig.json
+C:\Users\bgyou\Desktop\PSDLab2 Starter\PSDLabs\bin\Debug\net8.0\PSDLabs.dll
+C:\Users\bgyou\Desktop\PSDLab2 Starter\PSDLabs\bin\Debug\net8.0\PSDLabs.pdb
+C:\Users\bgyou\Desktop\PSDLab2 Starter\PSDLabs\obj\Debug\net8.0\PSDLabs.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\bgyou\Desktop\PSDLab2 Starter\PSDLabs\obj\Debug\net8.0\PSDLabs.AssemblyInfoInputs.cache
+C:\Users\bgyou\Desktop\PSDLab2 Starter\PSDLabs\obj\Debug\net8.0\PSDLabs.AssemblyInfo.cs
+C:\Users\bgyou\Desktop\PSDLab2 Starter\PSDLabs\obj\Debug\net8.0\PSDLabs.csproj.CoreCompileInputs.cache
+C:\Users\bgyou\Desktop\PSDLab2 Starter\PSDLabs\obj\Debug\net8.0\PSDLabs.dll
+C:\Users\bgyou\Desktop\PSDLab2 Starter\PSDLabs\obj\Debug\net8.0\refint\PSDLabs.dll
+C:\Users\bgyou\Desktop\PSDLab2 Starter\PSDLabs\obj\Debug\net8.0\PSDLabs.pdb
+C:\Users\bgyou\Desktop\PSDLab2 Starter\PSDLabs\obj\Debug\net8.0\PSDLabs.genruntimeconfig.cache
+C:\Users\bgyou\Desktop\PSDLab2 Starter\PSDLabs\obj\Debug\net8.0\ref\PSDLabs.dll
+C:\Users\dima\Downloads\PSDLab2 Starter\PSDLab2 Starter\PSDLabs\obj\Debug\net8.0\PSDLabs.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\dima\Downloads\PSDLab2 Starter\PSDLab2 Starter\PSDLabs\obj\Debug\net8.0\PSDLabs.AssemblyInfoInputs.cache
+C:\Users\dima\Downloads\PSDLab2 Starter\PSDLab2 Starter\PSDLabs\obj\Debug\net8.0\PSDLabs.AssemblyInfo.cs
+C:\Users\dima\Downloads\PSDLab2 Starter\PSDLab2 Starter\PSDLabs\obj\Debug\net8.0\PSDLabs.csproj.CoreCompileInputs.cache
+C:\Users\dima\Downloads\PSDLab2 Starter\PSDLab2 Starter\PSDLabs\obj\Debug\net8.0\PSDLabs.dll
+C:\Users\dima\Downloads\PSDLab2 Starter\PSDLab2 Starter\PSDLabs\obj\Debug\net8.0\refint\PSDLabs.dll
+C:\Users\dima\Downloads\PSDLab2 Starter\PSDLab2 Starter\PSDLabs\obj\Debug\net8.0\PSDLabs.pdb
+C:\Users\dima\Downloads\PSDLab2 Starter\PSDLab2 Starter\PSDLabs\bin\Debug\net8.0\PSDLabs.exe
+C:\Users\dima\Downloads\PSDLab2 Starter\PSDLab2 Starter\PSDLabs\bin\Debug\net8.0\PSDLabs.deps.json
+C:\Users\dima\Downloads\PSDLab2 Starter\PSDLab2 Starter\PSDLabs\bin\Debug\net8.0\PSDLabs.runtimeconfig.json
+C:\Users\dima\Downloads\PSDLab2 Starter\PSDLab2 Starter\PSDLabs\bin\Debug\net8.0\PSDLabs.dll
+C:\Users\dima\Downloads\PSDLab2 Starter\PSDLab2 Starter\PSDLabs\bin\Debug\net8.0\PSDLabs.pdb
+C:\Users\dima\Downloads\PSDLab2 Starter\PSDLab2 Starter\PSDLabs\obj\Debug\net8.0\PSDLabs.genruntimeconfig.cache
+C:\Users\dima\Downloads\PSDLab2 Starter\PSDLab2 Starter\PSDLabs\obj\Debug\net8.0\ref\PSDLabs.dll
+C:\Users\dima\Downloads\PSDLab2 Starter\PSDLab2 Starter\PSDLabs\bin\Debug\net8.0\HighScoreLibrary.dll
+C:\Users\dima\Downloads\PSDLab2 Starter\PSDLab2 Starter\PSDLabs\bin\Debug\net8.0\HighScoreLibrary.pdb
+C:\Users\dima\Downloads\PSDLab2 Starter\PSDLab2 Starter\PSDLabs\obj\Debug\net8.0\PSDLabs.csproj.AssemblyReference.cache
+C:\Users\dima\Downloads\PSDLab2 Starter\PSDLab2 Starter\PSDLabs\obj\Debug\net8.0\PSDLabs.csproj.Up2Date
+C:\Users\dima\Downloads\PSDLab2 Starter\Corsework\PSDLabs\bin\Debug\net8.0\PSDLabs.exe
+C:\Users\dima\Downloads\PSDLab2 Starter\Corsework\PSDLabs\bin\Debug\net8.0\PSDLabs.deps.json
+C:\Users\dima\Downloads\PSDLab2 Starter\Corsework\PSDLabs\bin\Debug\net8.0\PSDLabs.runtimeconfig.json
+C:\Users\dima\Downloads\PSDLab2 Starter\Corsework\PSDLabs\bin\Debug\net8.0\PSDLabs.dll
+C:\Users\dima\Downloads\PSDLab2 Starter\Corsework\PSDLabs\bin\Debug\net8.0\PSDLabs.pdb
+C:\Users\dima\Downloads\PSDLab2 Starter\Corsework\PSDLabs\bin\Debug\net8.0\HighScoreLibrary.dll
+C:\Users\dima\Downloads\PSDLab2 Starter\Corsework\PSDLabs\bin\Debug\net8.0\HighScoreLibrary.pdb
+C:\Users\dima\Downloads\PSDLab2 Starter\Corsework\PSDLabs\obj\Debug\net8.0\PSDLabs.csproj.AssemblyReference.cache
+C:\Users\dima\Downloads\PSDLab2 Starter\Corsework\PSDLabs\obj\Debug\net8.0\PSDLabs.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\dima\Downloads\PSDLab2 Starter\Corsework\PSDLabs\obj\Debug\net8.0\PSDLabs.AssemblyInfoInputs.cache
+C:\Users\dima\Downloads\PSDLab2 Starter\Corsework\PSDLabs\obj\Debug\net8.0\PSDLabs.AssemblyInfo.cs
+C:\Users\dima\Downloads\PSDLab2 Starter\Corsework\PSDLabs\obj\Debug\net8.0\PSDLabs.csproj.CoreCompileInputs.cache
+C:\Users\dima\Downloads\PSDLab2 Starter\Corsework\PSDLabs\obj\Debug\net8.0\PSDLabs.csproj.Up2Date
+C:\Users\dima\Downloads\PSDLab2 Starter\Corsework\PSDLabs\obj\Debug\net8.0\PSDLabs.dll
+C:\Users\dima\Downloads\PSDLab2 Starter\Corsework\PSDLabs\obj\Debug\net8.0\refint\PSDLabs.dll
+C:\Users\dima\Downloads\PSDLab2 Starter\Corsework\PSDLabs\obj\Debug\net8.0\PSDLabs.pdb
+C:\Users\dima\Downloads\PSDLab2 Starter\Corsework\PSDLabs\obj\Debug\net8.0\PSDLabs.genruntimeconfig.cache
+C:\Users\dima\Downloads\PSDLab2 Starter\Corsework\PSDLabs\obj\Debug\net8.0\ref\PSDLabs.dll

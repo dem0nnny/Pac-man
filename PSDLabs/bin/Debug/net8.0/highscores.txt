@@ -1,0 +1,16 @@
+E,4
+sad,4
+Q,8
+w,20
+Dima,54
+dima,63
+fo,90
+sdsasd,103
+dima,108
+hello,242
+dima,32,LOSE
+misha,122,LOSE
+adri,44,LOSE
+ss,30,LOSE
+qq,20,LOSE
+Video,54,LOSE

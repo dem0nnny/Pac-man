@@ -1,0 +1,14 @@
+# dependencies
+node_modules/
+
+# python
+__pycache__/
+*.pyc
+.venv/
+
+# secrets
+.env
+
+# OS junk
+.DS_Store
+Thumbs.db
